@@ -1,0 +1,16 @@
+<svg width="900" height="54" viewBox="0 0 900 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="898" height="52" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <rect x="1" y="51" width="898" height="2" rx="1" fill="url(#line)"/>
+  <text x="24" y="31" fill="#64748b" font-size="11.5" class="mono">dtc245200664-art // Nông Hùng Nguyên</text>
+  <text x="876" y="31" text-anchor="end" fill="#475569" font-size="11.5" class="mono">.NET 10 • RabbitMQ • PostgreSQL • Docker</text>
+</svg>
